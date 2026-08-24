@@ -1,0 +1,16 @@
+{
+  "folders": [
+    {
+      "name": "OPPS",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/android/.gradle": true,
+      "**/android/app/build": true,
+      "**/dist-desktop": true
+    }
+  }
+}
