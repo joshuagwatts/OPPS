@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">OPPS</string>
+    <string name="title_activity_main">OPPS</string>
+    <string name="package_name">com.joshuagwatts.opps</string>
+    <string name="custom_url_scheme">com.joshuagwatts.opps</string>
+</resources>

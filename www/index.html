@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c0a08" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="OPPS" />
+  <title>OPPS</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,500;0,9..40,700;1,9..40,500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="top">
+    <span class="brand">OPPS</span>
+    <button type="button" id="posture" class="posture">SECURE</button>
+    <span class="spacer"></span>
+    <span id="xp" class="xp"></span>
+    <span id="status" class="status"></span>
+  </header>
+  <main id="view"></main>
+  <nav class="tabs" id="tabs">
+    <button type="button" data-tab="opps" class="on">OPPS</button>
+    <button type="button" data-tab="kit">KIT</button>
+    <button type="button" data-tab="chat">CHAT</button>
+    <button type="button" data-tab="vibe">VIBE</button>
+    <button type="button" data-tab="data">DATA</button>
+  </nav>
+  <aside id="comm" hidden>
+    <header class="top">
+      <span class="brand">CHAT</span>
+      <span class="spacer"></span>
+      <button type="button" id="comm-close">CLOSE</button>
+    </header>
+    <div id="log"></div>
+    <div class="composer">
+      <textarea id="input" rows="2" placeholder="Hunt, scrape, draft, talk…"></textarea>
+      <button type="button" id="send" class="primary">SEND</button>
+    </div>
+  </aside>
+  <script type="module" src="./boot.js"></script>
+</body>
+</html>

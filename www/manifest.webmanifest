@@ -1,0 +1,9 @@
+{
+  "name": "OPPS",
+  "short_name": "OPPS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c0a08",
+  "theme_color": "#0c0a08",
+  "description": "Gamified opportunities + resume coach"
+}

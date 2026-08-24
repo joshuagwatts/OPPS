@@ -1,0 +1,21 @@
+{
+  "appId": "com.joshuagwatts.opps",
+  "appName": "OPPS",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true,
+    "adjustMarginsForEdgeToEdge": "disable",
+    "backgroundColor": "#0c0a08"
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#0c0a08",
+    "preferredContentMode": "mobile",
+    "allowsLinkPreview": false
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist-desktop/
+dist/
+.DS_Store
+*.log
+.env
+.env.*
+android/.gradle/
+android/app/build/
+android/build/
+ios/App/Pods/
+*.apk
+*.ipa
+*.dmg
+*.exe
+.idea/
+.vscode/
